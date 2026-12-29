@@ -1,1 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAKI STUDIO | Creative Digital Studio</title>
+<meta name="description" content="TAKI STUDIO — Website design, video editing and graphic design.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,sans-serif;background:#f2f0e9;color:#20221d}
+nav{height:75px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ddd;position:sticky;top:0;background:#f2f0e9;z-index:5}
+.logo{font-size:20px;font-weight:800;letter-spacing:2px}
+.logo span{color:#899477}
+nav a{margin-left:25px;text-decoration:none;color:#333;font-size:12px;font-weight:700}
+.hero{min-height:650px;padding:100px 9%;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}
+.tag{font-size:11px;letter-spacing:3px;color:#78836b;font-weight:800}
+h1{font-size:clamp(55px,8vw,100px);line-height:.98;letter-spacing:-6px;margin:25px 0}
+h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:#879477}
+.desc{color:#777;line-height:2;font-size:14px;max-width:470px}
+.btn{display:inline-block;background:#20221d;color:white;text-decoration:none;padding:16px 25px;margin:28px 10px 0 0;font-size:12px;font-weight:700;transition:.3s}
+.btn:hover{transform:translateY(-5px);background:#78836b}
+.visual{height:410px;background:linear-gradient(140deg,#aeb89d,#58644d);border-radius:8px;display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:20px 25px 50px #3332}
+.visual:before{content:"";width:250px;height:250px;border:1px solid #ffffff88;border-radius:50%;position:absolute}
+.visual:after{content:"";width:170px;height:170px;background:linear-gradient(140deg,#f5f4ed,#8e9a7d);border-radius:25px;transform:rotate(35deg);box-shadow:20px 20px 40px #2225;animation:float 5s infinite ease-in-out}
+.visual strong{position:absolute;z-index:2;color:white;font-size:65px;font-family:Georgia;letter-spacing:-5px}
+@keyframes float{50%{transform:translateY(-20px) rotate(45deg)}}
+.marquee{background:#20221d;color:white;padding:20px;text-align:center;letter-spacing:3px;font-size:11px;font-weight:700}
+section.content{padding:90px 9%}
+.heading{font-size:52px;letter-spacing:-3px;margin:15px 0 35px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#e5e4da;padding:30px;min-height:260px;border:1px solid #d8d8ce;transition:.3s}
+.card:hover{transform:translateY(-8px);background:#fff}
+.number{font-size:11px;color:#899477;font-weight:800}
+.card h3{font-size:23px;margin:55px 0 12px}
+.card p{font-size:12px;line-height:1.9;color:#777}
+.projects{background:#e7e6dc}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project{height:280px;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
+.project:nth-child(1){background:#a9b49a}
+.project:nth-child(2){background:#c69e89}
+.project:nth-child(3){background:#333a30;color:white}
+.project small{letter-spacing:2px;font-weight:800}
+.project strong{font-size:35px;line-height:1.1}
+.project em{font-family:Georgia;font-weight:400}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-art{height:320px;background:#242720;color:#e8e8dc;display:grid;place-items:center;font:italic 150px Georgia}
+.about p{font-size:13px;color:#777;line-height:2}
+.contact{background:#20221d;color:white;padding:85px 9%;display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.contact p{color:#b7b9ad;font-size:13px;line-height:2;margin-top:20px}
+form{display:grid;gap:13px}
+input,textarea,select{width:100%;padding:15px;background:#30342b;border:1px solid #555b4b;color:white;font:13px Manrope}
+label{font-size:11px;color:#b7b9ad}
+button{padding:16px;background:#dce1cf;color:#20221d;border:0;font-weight:800;cursor:pointer}
+footer{padding:28px 8%;display:flex;justify-content:space-between;font-size:10px;color:#777}
+@media(max-width:750px){
+ nav{padding:0 5%}nav a{margin-left:10px;font-size:10px}
+ .hero{grid-template-columns:1fr;padding:70px 7%}
+ .visual{height:320px}.cards,.project-grid,.about,.contact{grid-template-columns:1fr}
+ section.content{padding:65px 7%}
+ .heading{font-size:42px}
+ .contact{padding:65px 7%}
+ footer{gap:15px;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">TAKI <span>STUDIO.</span></div>
+<div>
+<a href="#services">SERVICES</a>
+<a href="#projects">WORK</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</div>
+</nav>
 
+<main>
+<section class="hero">
+<div>
+<div class="tag">INDEPENDENT CREATIVE STUDIO</div>
+<h1>We make<br><em>digital</em> feel<br>different.</h1>
+<p class="desc">We create memorable websites, videos and visuals for ambitious ideas. আপনার আইডিয়াকে দিই আধুনিক ডিজিটাল রূপ।</p>
+<a class="btn" href="#contact">START A PROJECT ↗</a>
+<a class="btn" href="#projects">EXPLORE WORK ↓</a>
+</div>
+<div class="visual"><strong>T.</strong></div>
+</section>
+
+<div class="marquee">WEBSITE DESIGN ✳ VIDEO EDITING ✳ GRAPHIC DESIGN ✳ CREATIVE IDEAS</div>
+
+<section class="content" id="services">
+<div class="tag">WHAT WE DO / 01</div>
+<h2 class="heading">Digital craft.<br><em>Real purpose.</em></h2>
+<div class="cards">
+<div class="card"><div class="number">01 / WEB</div><h3>Website Design</h3><p>Business websites, online shops, portfolios and landing pages.</p></div>
+<div class="card"><div class="number">02 / MOTION</div><h3>Video Editing</h3><p>Reels, Shorts, product promos and social media videos.</p></div>
+<div class="card"><div class="number">03 / VISUAL</div><h3>Graphic Design</h3><p>Posters, banners, social creatives and brand visuals.</p></div>
+</div>
+</section>
+
+<section class="content projects" id="projects">
+<div class="tag">SELECTED CONCEPTS / 02</div>
+<h2 class="heading">Made to be <em>remembered.</em></h2>
+<div class="project-grid">
+<div class="project"><small>WEB CONCEPT / 001</small><strong>NOVA<br><em>OBJECTS.</em></strong></div>
+<div class="project"><small>MOTION / 002</small><strong>PLAY<br><em>WITH</em><br>IDEAS.</strong></div>
+<div class="project"><small>VISUAL / 003</small><strong>LESS<br><em>BUT</em><br>BETTER.</strong></div>
+</div>
+<p style="font-size:11px;color:#777;margin-top:18px">These are demo concepts, not completed client projects.</p>
+</section>
+
+<section class="content about" id="about">
+<div class="about-art">T✳</div>
+<div>
+<div class="tag">ABOUT TAKI / 03</div>
+<h2 class="heading">Good ideas deserve <em>great design.</em></h2>
+<p>TAKI STUDIO is a creative digital service brand. We help individuals and small businesses with website design, video editing and graphic design — with care, clarity and creativity.</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div>
+<div class="tag">HAVE A PROJECT? / 04</div>
+<h2 class="heading">Let's make<br><em>something great.</em></h2>
+<p>Tell us about your project. We will discuss the work and details with you.</p>
+</div>
+<form id="contactForm">
+<label>Your name<input id="name" required placeholder="Your name"></label>
+<label>Service<select id="service"><option>Website Design</option><option>Video Editing</option><option>Graphic Design</option><option>Other</option></select></label>
+<label>Project details<textarea id="details" rows="4" placeholder="Tell us about your project"></textarea></label>
+<button type="submit">SEND ON WHATSAPP ↗</button>
+</form>
+</section>
+</main>
+<footer><b>TAKI STUDIO.</b><span>© 2026 TAKI STUDIO</span><a href="#top">BACK TO TOP ↑</a></footer>
+<script>
+const WHATSAPP_NUMBER="8801XXXXXXXXX";
+document.getElementById("contactForm").addEventListener("submit",function(e){
+e.preventDefault();
+if(WHATSAPP_NUMBER==="8801XXXXXXXXX"){
+alert("WhatsApp number has not been configured yet.");
+return;
+}
+const msg="Hello TAKI STUDIO!%0AName: "+encodeURIComponent(document.getElementById("name").value)+"%0AService: "+encodeURIComponent(document.getElementById("service").value)+"%0ADetails: "+encodeURIComponent(document.getElementById("details").value);
+window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+msg,"_blank");
+});
+</script>
+</body>
+</html>
